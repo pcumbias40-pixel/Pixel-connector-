@@ -1,0 +1,6 @@
+mcp
+pillow
+uvicorn
+starlette
+numpy
+opencv-python-headless
